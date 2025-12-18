@@ -53,12 +53,7 @@ export function About() {
 					Hi, I&apos;m Christopher
 				</h1>
 				<p className="text-lg text-muted-foreground">
-					I enable data-driven decision-making at SBB and previously at
-					Novartis. My expertise lies in developing solutions for data analysis
-					workflows, carefully balancing algorithmic automation with human
-					knowledge to ensure high-quality analytical outcomes. I studied
-					Computer Science at the University of Zurich, where I focused on
-					Business Informatics and Banking & Finance.
+					Master Student in Management, Technology and Economics at ETH Zurich. Experience as a data analyst and scientist at SBB and Novartis.
 				</p>
 
 				{Medialinks}
